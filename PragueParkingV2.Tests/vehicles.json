@@ -1,0 +1,66 @@
+[
+  {
+    "SpotNumber": 1,
+    "Vehicles": [
+      {
+        "RegNumber": "TEST123",
+        "ParkedAt": "2025-11-04T07:46:17.8254678+01:00",
+        "Type": "Car"
+      }
+    ]
+  },
+  {
+    "SpotNumber": 2,
+    "Vehicles": [
+      {
+        "RegNumber": "TEST123",
+        "ParkedAt": "2025-11-04T07:46:17.8254678+01:00",
+        "Type": "Car"
+      }
+    ]
+  },
+  {
+    "SpotNumber": 3,
+    "Vehicles": [
+      {
+        "RegNumber": "TEST123",
+        "ParkedAt": "2025-11-04T07:46:17.8254678+01:00",
+        "Type": "Car"
+      }
+    ]
+  },
+  {
+    "SpotNumber": 4,
+    "Vehicles": [
+      {
+        "RegNumber": "TEST123",
+        "ParkedAt": "2025-11-04T07:46:17.8254678+01:00",
+        "Type": "Car"
+      }
+    ]
+  },
+  {
+    "SpotNumber": 5,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 6,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 7,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 8,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 9,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 10,
+    "Vehicles": []
+  }
+]

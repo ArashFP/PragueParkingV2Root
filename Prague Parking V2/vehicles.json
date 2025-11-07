@@ -1,0 +1,426 @@
+[
+  {
+    "SpotNumber": 1,
+    "Vehicles": [
+      {
+        "RegNumber": "EEZ06E",
+        "ParkedAt": "2025-11-04T08:25:50.8165357+01:00",
+        "Type": "Car"
+      }
+    ]
+  },
+  {
+    "SpotNumber": 2,
+    "Vehicles": [
+      {
+        "RegNumber": "EEZ06E",
+        "ParkedAt": "2025-11-04T08:25:50.8165357+01:00",
+        "Type": "Car"
+      }
+    ]
+  },
+  {
+    "SpotNumber": 3,
+    "Vehicles": [
+      {
+        "RegNumber": "EEZ06E",
+        "ParkedAt": "2025-11-04T08:25:50.8165357+01:00",
+        "Type": "Car"
+      }
+    ]
+  },
+  {
+    "SpotNumber": 4,
+    "Vehicles": [
+      {
+        "RegNumber": "EEZ06E",
+        "ParkedAt": "2025-11-04T08:25:50.8165357+01:00",
+        "Type": "Car"
+      }
+    ]
+  },
+  {
+    "SpotNumber": 5,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 6,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 7,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 8,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 9,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 10,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 11,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 12,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 13,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 14,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 15,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 16,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 17,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 18,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 19,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 20,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 21,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 22,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 23,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 24,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 25,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 26,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 27,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 28,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 29,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 30,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 31,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 32,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 33,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 34,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 35,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 36,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 37,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 38,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 39,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 40,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 41,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 42,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 43,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 44,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 45,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 46,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 47,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 48,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 49,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 50,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 51,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 52,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 53,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 54,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 55,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 56,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 57,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 58,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 59,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 60,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 61,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 62,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 63,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 64,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 65,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 66,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 67,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 68,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 69,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 70,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 71,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 72,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 73,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 74,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 75,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 76,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 77,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 78,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 79,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 80,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 81,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 82,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 83,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 84,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 85,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 86,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 87,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 88,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 89,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 90,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 91,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 92,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 93,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 94,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 95,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 96,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 97,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 98,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 99,
+    "Vehicles": []
+  },
+  {
+    "SpotNumber": 100,
+    "Vehicles": []
+  }
+]

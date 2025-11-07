@@ -1,0 +1,6 @@
+﻿You must respect the file format and structure shown below! Else the application will fail to extract the data!
+Pricelist in CZK
+Car: 10
+Motorcycle: 5
+Bicycle: 2
+Bus: 40
